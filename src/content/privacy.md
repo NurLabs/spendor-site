@@ -48,7 +48,7 @@ Your data stays on your device until you delete it. You can:
 - use **Settings → Erase everything**
 - uninstall the app
 
-After an export, a temporary copy of the file can stay in the app's private storage until your phone clears it or you uninstall the app, even if you use Erase everything. Files you saved or sent elsewhere, and copies in your phone's backup, have to be deleted there.
+Erase everything also removes the temporary copies the app keeps after you send a backup or a CSV file. On iPhone, iOS can keep a temporary copy of a backup you restored until it clears it itself. Files you saved or sent elsewhere, and copies in your phone's backup, have to be deleted there.
 
 ## Your rights
 
