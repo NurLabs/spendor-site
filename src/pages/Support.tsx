@@ -16,7 +16,7 @@ const FAQ: { question: string; answer: ReactNode }[] = [
   },
   {
     question: 'How do I move to a new phone?',
-    answer: <>On the old phone, open <b>Settings → Backup and restore</b> and send a copy to yourself. On the new one, tap <b>Restore a backup</b> on the welcome screen. We have no copy, so make the backup before you erase the old phone.</>,
+    answer: <>On the old phone, open <b>Settings → Backup and restore</b> and send a copy to yourself. On the new one, finish the short intro, then open <b>Settings → Backup and restore → Restore from a file</b>. We have no copy, so make the backup before you erase the old phone.</>,
   },
   {
     question: 'I lost my phone. Can you restore my data?',
