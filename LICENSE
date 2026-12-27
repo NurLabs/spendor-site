@@ -1,0 +1,9 @@
+Copyright (c) 2026 NurLabs. All rights reserved.
+
+This repository contains the source of the Spendor website, with artwork and
+screenshots from the Spendor app. It is published for viewing only. No one may
+copy, modify, distribute or use the code, text, artwork or screenshots without
+written permission from NurLabs.
+
+Third-party packages stay under their own licenses, listed in package.json.
+The Nunito font is licensed under the SIL Open Font License 1.1.

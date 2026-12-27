@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/nunito';
+
+/* The app's own colours, from src/components/ui.tsx in the Spendor repo. */
+:root {
+  color-scheme: light dark;
+  --bg: #eaf5ee; --card: #ffffff; --ink: #10241b; --soft: #52665c; --line: #d3e5da;
+  --accent: #0a8553; --lip: #066240; --on-accent: #ffffff; --track: #cdeedc; --danger: #d42f3c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c1612; --card: #17241e; --ink: #eff8f3; --soft: #9db3a8; --line: #294036;
+    --accent: #25c786; --lip: #12875a; --on-accent: #04160e; --track: #17452f; --danger: #ff7b80;
+  }
+}
+
+@theme inline {
+  --font-sans: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-lip: var(--lip);
+  --color-on-accent: var(--on-accent);
+  --color-track: var(--track);
+  --color-danger: var(--danger);
+}
+
+/* Cards and buttons stand on a thicker bottom edge, as in the app. */
+@utility raised {
+  border: 2px solid var(--line);
+  border-bottom-width: 6px;
+}
+@utility press {
+  box-shadow: 0 5px 0 var(--lip);
+  transition: transform 110ms ease-out, box-shadow 110ms ease-out;
+  &:active { transform: translateY(5px); box-shadow: 0 0 0 var(--lip); }
+}
+@utility display {
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-[17px] leading-relaxed font-semibold text-ink antialiased; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+/* The app's `rise` entrance. */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
