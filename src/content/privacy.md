@@ -7,11 +7,12 @@ Spendor is an expense tracker made by NurLabs ("we"). This policy explains what 
 ## In short
 
 - We don't collect, receive, sell or share your data. We can't see it.
-- There is no account, no ads, no analytics and no tracking.
+- There is no account, even with a profile, and no ads, no analytics and no tracking.
 - What you enter is stored on your device. It leaves only when you send it somewhere, or through your phone's own backup.
 
 ## What the app stores on your device
 
+- **Your profile:** the name and picture you choose, both optional, and the days you mark as no-spend. Streaks and badges are worked out on your device
 - **What you enter:** transactions, notes, tags, categories, budgets, subscriptions and savings goals
 - **Your settings:** such as currency, theme, reminders and app lock
 - **Working copies:** the figures shown in the home screen widget, the text of upcoming reminders, and your previous data after you restore a backup, so that you can undo it
