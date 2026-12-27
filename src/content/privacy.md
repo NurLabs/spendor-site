@@ -12,7 +12,7 @@ Spendor is an expense tracker made by NurLabs ("we"). This policy explains what 
 
 ## What the app stores on your device
 
-- **Your profile:** the name and picture you choose, both optional, and the days you mark as no-spend. Streaks and badges are worked out on your device
+- **Your profile:** the name and picture you choose, both optional, and the days you mark as no-spend. Streaks, badges and XP are worked out on your device. If you use your own photo, you pick it in your phone's photo picker, so Spendor only gets that one. It keeps a small copy, which is also part of your backups
 - **What you enter:** transactions, notes, tags, categories, budgets, subscriptions and savings goals
 - **Your settings:** such as currency, theme, reminders and app lock
 - **Working copies:** the figures shown in the home screen widget, the text of upcoming reminders, and your previous data after you restore a backup, so that you can undo it
