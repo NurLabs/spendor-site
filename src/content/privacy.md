@@ -56,7 +56,7 @@ Privacy laws such as the GDPR and CCPA give you rights to access, correct, expor
 
 ## Our website
 
-The Spendor website has no cookies, analytics or ads, and what you type into its demo stays in your browser. It is hosted on GitHub Pages, which logs visitors' IP addresses for security. If you open a support request on GitHub, what you write there is public.
+The Spendor website has no cookies, analytics or ads, and what you type into its demo stays in your browser. It is hosted on GitHub Pages, which logs visitors' IP addresses for security. If you email us, we use your address and message only to answer you.
 
 ## Children
 
@@ -68,4 +68,4 @@ If the app starts to handle data differently, we will update this policy and its
 
 ## Contact
 
-Questions about privacy? Write to **[CONTACT EMAIL]**.
+Questions about privacy? Write to [shahbaazalam78@gmail.com](mailto:shahbaazalam78@gmail.com).

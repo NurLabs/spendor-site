@@ -58,4 +58,4 @@ We may update these terms. The date at the top shows the latest version. If you 
 
 ## Contact
 
-Questions? Write to **[CONTACT EMAIL]**.
+Questions? Write to [shahbaazalam78@gmail.com](mailto:shahbaazalam78@gmail.com).

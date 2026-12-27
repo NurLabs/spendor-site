@@ -6,8 +6,8 @@ export const SITE = {
   description:
     'A fast, private expense tracker. Spendor subtracts your spending and upcoming bills from your budget, so you always know what you can still spend.',
   status: 'Coming soon to iPhone and Android',
-  /** Where people can reach us. `text` also replaces the placeholder in the legal documents. */
-  contact: { text: 'github.com/NurLabs/spendor-site/issues', href: 'https://github.com/NurLabs/spendor-site/issues' },
+  /** Also written in the privacy policy and the terms. */
+  email: 'shahbaazalam78@gmail.com',
 } as const
 
 export type RouteMeta = { path: string; title: string; description: string }

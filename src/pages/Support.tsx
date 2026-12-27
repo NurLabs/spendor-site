@@ -56,8 +56,8 @@ export const Support = () => (
     <div className="mt-6 rounded-[20px] bg-track p-5">
       <h2 className="text-lg font-black">Something else?</h2>
       <p>
-        Open a request at <a href={SITE.contact.href} className={`${LINK} break-words`}>{SITE.contact.text}</a>.
-        Requests are public, so leave out personal details and amounts.
+        Write to <a href={`mailto:${SITE.email}`} className={`${LINK} break-words`}>{SITE.email}</a>.
+        If something isn’t working, include your phone’s model and the app version from the bottom of Settings.
       </p>
     </div>
   </Page>

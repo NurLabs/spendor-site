@@ -47,7 +47,7 @@ export function Layout() {
         <p>© 2026 {SITE.developer}</p>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
           {LINKS.map(({ to, label }) => <Link key={to} to={to} className="hover:text-ink">{label}</Link>)}
-          <a href={SITE.contact.href} className="hover:text-ink">Contact</a>
+          <a href={`mailto:${SITE.email}`} className="hover:text-ink">Contact</a>
         </nav>
       </footer>
     </>
