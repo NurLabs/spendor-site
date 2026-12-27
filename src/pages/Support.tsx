@@ -1,0 +1,64 @@
+import type { ReactNode } from 'react'
+import { Link } from 'react-router'
+import { Page } from '@/components/Page'
+import { SITE } from '@/data/site'
+
+const LINK = 'font-extrabold text-accent underline underline-offset-4'
+
+const FAQ: { question: string; answer: ReactNode }[] = [
+  {
+    question: 'When can I get Spendor?',
+    answer: 'It isn’t in the app stores yet. This page will have the links when it is.',
+  },
+  {
+    question: 'What does it cost?',
+    answer: 'Spendor is currently free, with no ads and no in-app purchases.',
+  },
+  {
+    question: 'How do I move to a new phone?',
+    answer: <>On the old phone, open <b>Settings → Backup and restore</b> and send a copy to yourself. On the new one, tap <b>Restore a backup</b> on the welcome screen. We have no copy, so make the backup before you erase the old phone.</>,
+  },
+  {
+    question: 'I lost my phone. Can you restore my data?',
+    answer: 'No. Your data was only ever on your phone, so we have nothing to restore. If you have a backup file, or your phone made its own backup, you can use that.',
+  },
+  {
+    question: 'My reminders don’t arrive',
+    answer: 'Check that notifications for Spendor are allowed in your phone’s settings. Some phones also delay them to save battery, so allow Spendor to run in the background.',
+  },
+  {
+    question: 'Why does the widget show old figures?',
+    answer: <>The widget updates when you use the app, and says which day its figures are from. If it shows <b>Locked</b> or <b>Hidden</b>, app lock or Hide amounts is on.</>,
+  },
+  {
+    question: 'Can it connect to my bank?',
+    answer: 'No. You log what you spend yourself, so Spendor never needs your bank details.',
+  },
+  {
+    question: 'How do I delete my data?',
+    answer: <>Use <b>Settings → Erase everything</b>, or uninstall the app. The <Link to="/privacy#keeping-and-deleting-your-data" className={LINK}>Privacy Policy</Link> explains which copies can remain.</>,
+  },
+]
+
+export const Support = () => (
+  <Page art="bulb" title="Support" intro="Quick answers, and a way to reach us.">
+    <div className="divide-y-2 divide-line">
+      {FAQ.map(({ question, answer }) => (
+        <details key={question} className="group py-1">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-3 text-lg font-extrabold [&::-webkit-details-marker]:hidden">
+            {question}
+            <span aria-hidden className="text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p className="pb-4 text-soft">{answer}</p>
+        </details>
+      ))}
+    </div>
+    <div className="mt-6 rounded-[20px] bg-track p-5">
+      <h2 className="text-lg font-black">Something else?</h2>
+      <p>
+        Open a request at <a href={SITE.contact.href} className={`${LINK} break-words`}>{SITE.contact.text}</a>.
+        Requests are public, so leave out personal details and amounts.
+      </p>
+    </div>
+  </Page>
+)
