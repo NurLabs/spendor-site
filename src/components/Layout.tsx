@@ -1,9 +1,14 @@
+declare const __BUILD_YEAR__: number
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { NOT_FOUND, ROUTES, SITE } from '@/data/site'
 import { image } from '@/lib/asset'
 
+/** The year of the build. Fixed, so the page hydrates the same as it was prerendered. */
+const YEAR = __BUILD_YEAR__
+
 const LINKS = [
+  { to: '/pricing', label: 'Pricing' },
   { to: '/support', label: 'Support' },
   { to: '/privacy', label: 'Privacy' },
   { to: '/terms', label: 'Terms' },
@@ -36,7 +41,7 @@ export function Layout() {
           {LINKS.map(({ to, label }) => (
             <NavLink key={to} to={to}
               className={({ isActive }) =>
-                `rounded-full px-3 py-2 hover:bg-track ${isActive ? 'bg-track text-accent' : ''} ${to === '/terms' ? 'max-sm:hidden' : ''}`}>
+                `rounded-full px-3 py-2 hover:bg-track ${isActive ? 'bg-track text-accent' : ''} ${to === '/terms' || to === '/privacy' ? 'max-sm:hidden' : ''}`}>
               {label}
             </NavLink>
           ))}
@@ -44,7 +49,7 @@ export function Layout() {
       </header>
       <main id="main"><Outlet /></main>
       <footer className="mx-auto mt-24 flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t-2 border-line px-5 py-8 text-[15px] text-soft">
-        <p>© 2026 {SITE.developer}</p>
+        <p>© {YEAR} {SITE.developer}</p>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
           {LINKS.map(({ to, label }) => <Link key={to} to={to} className="hover:text-ink">{label}</Link>)}
           <a href={`mailto:${SITE.email}`} className="hover:text-ink">Contact</a>

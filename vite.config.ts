@@ -17,7 +17,7 @@ const imageVersions = Object.fromEntries(
 export default defineConfig({
   // Served from https://nurlabs.github.io/spendor-site/. Build with BASE_PATH=/ for a custom domain.
   base: process.env.BASE_PATH ?? '/spendor-site/',
-  define: { __IMAGE_VERSIONS__: JSON.stringify(imageVersions) },
+  define: { __IMAGE_VERSIONS__: JSON.stringify(imageVersions), __BUILD_YEAR__: new Date().getFullYear() },
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': path.resolve(import.meta.dirname, './src') } },
 })

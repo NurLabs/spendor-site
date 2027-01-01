@@ -1,6 +1,9 @@
 import { Link } from 'react-router'
 import { Art } from '@/components/Art'
 import { BudgetDemo } from '@/components/BudgetDemo'
+import { FaqList } from '@/components/FaqList'
+import { PlanCards } from '@/components/PlanCards'
+import { TOP_FAQ } from '@/data/faq'
 import { EXTRAS, PRIVACY, SHOWCASE } from '@/data/features'
 import { SITE } from '@/data/site'
 import { image } from '@/lib/asset'
@@ -12,18 +15,29 @@ export function Home() {
     <>
       <Hero />
       <Sum />
+      <Steps />
       <div id="features" className="mx-auto grid max-w-5xl scroll-mt-6 gap-20 px-5 pt-24 md:gap-28 md:pt-32">
         {SHOWCASE.map((feature, i) => <Showcase key={feature.shot} {...feature} flipped={i % 2 === 1} />)}
       </div>
       <Extras />
       <Private />
+      <section id="pricing" className="mx-auto max-w-5xl scroll-mt-6 px-5 pt-24 md:pt-32">
+        <h2 className={`${HEADING} text-center`}>Free for good. More when you want it.</h2>
+        <div className="mt-10"><PlanCards compact /></div>
+      </section>
+      <section className="mx-auto max-w-3xl px-5 pt-24 md:pt-32">
+        <h2 className={`${HEADING} text-center`}>Questions</h2>
+        <div className="raised mt-8 rounded-[28px] bg-card px-5 py-3 sm:px-8"><FaqList items={TOP_FAQ} /></div>
+        <p className="mt-5 text-center">
+          <Link to="/support" className="font-extrabold text-accent underline underline-offset-4">All answers and how-tos</Link>
+        </p>
+      </section>
       <section className="mx-auto max-w-2xl px-5 pt-24 text-center">
         <img src={image('icon.png')} alt="" width={96} height={96} className="mx-auto rounded-[26px]" />
         <h2 className={`${HEADING} mt-6`}>Almost ready</h2>
-        <p className="mt-3 text-lg text-soft">
-          Spendor is on its way to iPhone and Android. Have a question or an idea before then?{' '}
-          <Link to="/support" className="font-extrabold text-accent underline underline-offset-4">Tell us</Link>.
-        </p>
+        <p className="mt-3 text-lg text-soft">Spendor is on its way to iPhone and Android. Want to hear the day it’s out?</p>
+        <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('Tell me when Spendor is out')}`}
+          className="press mt-7 inline-block rounded-[20px] bg-accent px-7 py-3.5 text-lg font-black text-on-accent">Tell me when it’s out</a>
       </section>
     </>
   )
@@ -40,7 +54,7 @@ function Hero() {
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4 max-md:justify-center">
           <a href="#features" className="press rounded-[20px] bg-accent px-7 py-3.5 text-lg font-black text-on-accent">See what it does</a>
-          <a href="#privacy" className="font-extrabold text-accent underline underline-offset-4">Why it’s private</a>
+          <Link to="/pricing" className="font-extrabold text-accent underline underline-offset-4">See the plans</Link>
         </div>
       </div>
       <BudgetDemo />
@@ -77,6 +91,32 @@ function Sum() {
         })}
       </ol>
       <p className="mt-6 text-center text-lg text-soft">With 13 days to go, that’s $100 a day.</p>
+    </section>
+  )
+}
+
+const STEPS = [
+  { art: 'target', title: 'Set a monthly budget', text: 'Include rent and bills. It takes ten seconds and you can change it anytime.' },
+  { art: 'pencil', title: 'Log as you go', text: 'Tap + or type “lunch 12”. Repeating bills log themselves.' },
+  { art: 'wallet', title: 'Know what’s left', text: 'One number, and what that means a day, always up to date.' },
+]
+
+function Steps() {
+  return (
+    <section aria-labelledby="steps" className="mx-auto max-w-5xl px-5 pt-24 md:pt-32">
+      <h2 id="steps" className={`${HEADING} text-center`}>How it works</h2>
+      <ol className="mt-10 grid gap-6 md:grid-cols-3">
+        {STEPS.map(({ art, title, text }, i) => (
+          <li key={title} className="raised rounded-[28px] bg-card p-6">
+            <div className="flex items-center gap-3">
+              <span className="grid size-9 place-items-center rounded-full bg-accent font-black text-on-accent">{i + 1}</span>
+              <Art name={art} size={48} />
+            </div>
+            <h3 className="mt-4 text-xl font-black">{title}</h3>
+            <p className="mt-1 text-soft">{text}</p>
+          </li>
+        ))}
+      </ol>
     </section>
   )
 }
