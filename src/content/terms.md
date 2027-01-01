@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Last updated:** December 27, 2026
+**Last updated:** January 1, 2027
 
 These terms are an agreement between you and NurLabs ("we") about the Spendor app. By using Spendor, you accept them. If you don't agree, please don't use the app.
 
@@ -26,9 +26,15 @@ Spendor helps you keep track of your money. Its figures, such as what's left to 
 
 Spendor doesn't connect to your bank, move money, or pay or cancel subscriptions. Reminders can arrive late or not at all, for example because of your phone's battery settings, so don't rely on them alone for a payment or a trial that is ending.
 
-## Price
+## Plans and payments
 
-Spendor is currently free and has no in-app purchases. If we add paid features, you will see the price first, and nothing is charged unless you agree.
+Spendor is free to use. Pro and Ultra are optional subscriptions that add more features, as listed on the plans screen in the app. They are not on sale yet. Once they are:
+
+- You see the price before you buy, and nothing is charged unless you confirm it in the App Store or Google Play.
+- The store takes the payment. Subscriptions renew monthly or yearly until you cancel, which you can do at any time in your store account. Cancelling stops the next renewal, and the plan stays until the end of the time you paid for.
+- A free trial, if offered, turns into a paid subscription at its end unless you cancel before.
+- Refunds are handled by the store, under its rules.
+- When a plan ends, nothing you entered is lost. Features of the plan stop, and you can keep using Free.
 
 ## Changes to the app
 

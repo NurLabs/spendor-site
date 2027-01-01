@@ -1,11 +1,11 @@
 export const SHOWCASE = [
   {
-    shot: 'entry', alt: 'Adding a $12.50 fuel expense with the calculator keypad',
+    shot: 'entry', alt: 'Adding a $12.50 fuel expense',
     title: 'Log it before you leave the till',
     text: 'Type an amount and tap a category, or write “coffee 4.50 yesterday” and let Spendor work out the rest.',
     points: [
-      'A calculator keypad for splitting a bill',
-      'Categories and subcategories you can add on the spot',
+      'Your phone’s own number keyboard',
+      'Your four most used categories one tap away',
       'One tap to log the things you buy often',
     ],
   },
@@ -24,7 +24,7 @@ export const SHOWCASE = [
     title: 'Compare months fairly',
     text: 'A month that isn’t over is measured against the same days of the one before, so the 12th never competes with the 31st.',
     points: [
-      'Week, month and year views',
+      'Week, month, quarter and year views',
       'Touch the chart to compare any day',
       'Totals by category, subcategory and tag',
     ],
@@ -34,7 +34,7 @@ export const SHOWCASE = [
     title: 'Find any purchase',
     text: 'Browse a list or a calendar that colours each day by how much you spent.',
     points: [
-      'Filter by period, category, tag or size',
+      'Pick any week, month or year, or filter by category and size',
       'Totals for whatever is on the screen',
       'Undo when you delete something by mistake',
     ],
@@ -44,9 +44,9 @@ export const SHOWCASE = [
 export const EXTRAS = [
   { art: 'piggy', title: 'Savings goals', text: 'What you’ve put aside, and what it takes each month to get there.' },
   { art: 'target', title: 'Category limits', text: 'See which ones are about to run out.' },
-  { art: 'phone', title: 'Home screen widget', text: 'What’s left to spend, without opening the app.' },
+  { art: 'phone', title: 'Home screen widgets', text: 'What’s left to spend, without opening the app.' },
   { art: 'bell', title: 'Daily reminder', text: 'A nudge to log your spending, at a time you pick.' },
-  { art: 'coin', title: '34 currencies', text: 'Each with its own symbol and decimals.' },
+  { art: 'coin', title: '153 currencies', text: 'Each with its flag, symbol and decimals.' },
   { art: 'bulb', title: 'Light and dark', text: 'Pick one, or follow your phone.' },
 ]
 

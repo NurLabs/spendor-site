@@ -13,7 +13,7 @@ export const SITE = {
 export type RouteMeta = { path: string; title: string; description: string }
 export const ROUTES: RouteMeta[] = [
   { path: '/', title: 'Spendor: know what you can still spend', description: SITE.description },
-  { path: '/support', title: 'Support · Spendor', description: 'Answers about backups, reminders, the widget and your data in Spendor, and how to reach us.' },
+  { path: '/support', title: 'Support · Spendor', description: 'How to use Spendor, and answers about plans, backups, reminders, the widget and your data.' },
   { path: '/privacy', title: 'Privacy Policy · Spendor', description: 'What happens to your data in Spendor. We don’t collect it, and we can’t see it.' },
   { path: '/terms', title: 'Terms of Use · Spendor', description: 'The terms for using the Spendor app, in plain words.' },
 ]
