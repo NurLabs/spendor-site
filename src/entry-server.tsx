@@ -5,6 +5,7 @@ import App from './App'
 import { BASENAME } from './lib/basename'
 
 export { NOT_FOUND, ROUTES, SITE } from './data/site'
+export { structuredData } from './data/seo'
 
 export const render = (route: string) =>
   renderToString(

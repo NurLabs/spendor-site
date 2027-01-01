@@ -2,13 +2,14 @@
 
 The public website for **Spendor**, a private expense tracker by NurLabs: <https://nurlabs.github.io/spendor-site/>
 
-It has a home page with a small demo of quick add, support, the privacy policy and the terms of use.
+It has a home page with a small demo of quick add, how it works, the plans and common questions, a pricing page with every feature compared, support with how-tos, the privacy policy and the terms of use.
 
 ## Stack
 
 - [Vite](https://vite.dev), React and TypeScript
 - [Tailwind CSS](https://tailwindcss.com), with the app's colours, font and 3D icons
 - Every page is prerendered to HTML when building, so it works for search engines and loads fast
+- Each page gets its own title, description, canonical address, social tags and [structured data](https://schema.org) (the app, its prices, questions and answers, breadcrumbs), plus `sitemap.xml`, `robots.txt` and a web manifest
 
 The site makes no requests to other servers. Keep it that way, because the privacy policy says so.
 
@@ -31,7 +32,9 @@ npm run preview   # serve dist/
 | --- | --- |
 | Name, address, contact, launch status and page titles | `src/data/site.ts` |
 | Features on the home page | `src/data/features.ts` |
-| Support questions | `src/pages/Support.tsx` |
+| Support questions and how-tos | `src/data/faq.ts` |
+| Plans, prices and the feature table (keep in step with the app's `src/lib/plans.ts`) | `src/data/plans.ts` |
+| Structured data for search engines | `src/data/seo.ts` |
 | Privacy policy and terms | `src/content` |
 | Colours and shared styles | `src/index.css` |
 | Picture shown when a link is shared | `scripts/social.html` |
